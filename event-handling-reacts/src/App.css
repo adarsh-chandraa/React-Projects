@@ -1,0 +1,13 @@
+.cont{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  /* width: 100vw;
+  height: 100vh; */
+
+}
+.p1{
+  border: 2px solid black;
+  /* padding: 10%;
+  width: 50%; */
+}
